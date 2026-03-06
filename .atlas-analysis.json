@@ -1,0 +1,152 @@
+{
+  "projectType": "saas",
+  "projectName": "Dokploy",
+  "projectDescription": "Self-hostable Platform as a Service (PaaS) for deploying and managing applications and databases",
+  "theme": "aspen",
+  "primaryColor": "#7c7c7a",
+  "lightColor": "#101010",
+  "darkColor": "#f4f4f4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/overview",
+              "concepts/applications",
+              "concepts/databases",
+              "concepts/docker-compose",
+              "concepts/projects",
+              "concepts/servers"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/applications",
+              "deployment/docker-compose",
+              "deployment/templates",
+              "deployment/buildpacks",
+              "deployment/domains",
+              "deployment/environment-variables"
+            ]
+          },
+          {
+            "group": "Databases",
+            "pages": [
+              "databases/overview",
+              "databases/postgresql",
+              "databases/mysql",
+              "databases/mariadb",
+              "databases/mongodb",
+              "databases/redis"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/backups",
+              "features/monitoring",
+              "features/multi-node",
+              "features/notifications",
+              "features/ssl-certificates",
+              "features/docker-registry"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/traefik-integration",
+              "advanced/docker-swarm",
+              "advanced/multi-server",
+              "advanced/git-providers",
+              "advanced/webhooks"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/installation",
+              "self-hosting/configuration",
+              "self-hosting/security",
+              "self-hosting/updates",
+              "self-hosting/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "api/applications",
+              "api/compose",
+              "api/databases",
+              "api/deployments",
+              "api/projects",
+              "api/servers",
+              "api/domains",
+              "api/backups"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Deploy applications (Node.js, PHP, Python, Go, Ruby, etc.)",
+    "Manage databases (PostgreSQL, MySQL, MongoDB, MariaDB, Redis)",
+    "Automate database backups to external storage",
+    "Docker Compose support for complex applications",
+    "Multi-node scaling with Docker Swarm",
+    "One-click deployment templates (Plausible, Pocketbase, Cal.com)",
+    "Traefik integration for routing and load balancing",
+    "Real-time resource monitoring (CPU, memory, storage, network)",
+    "Notifications via Slack, Discord, Telegram, Email",
+    "Multi-server deployment and management",
+    "RESTful API and CLI for automation",
+    "SSL certificate management"
+  ],
+  "publicApiSurface": [
+    "POST /api/admin.setupMonitoring",
+    "POST /api/application.create",
+    "POST /api/application.deploy",
+    "POST /api/compose.create",
+    "POST /api/compose.deploy",
+    "POST /api/postgres.create",
+    "POST /api/mysql.create",
+    "POST /api/mongo.create",
+    "POST /api/mariadb.create",
+    "POST /api/redis.create",
+    "POST /api/backup.create",
+    "POST /api/project.create",
+    "POST /api/server.create",
+    "POST /api/domain.create",
+    "POST /api/certificate.generate",
+    "POST /api/deployment.cancel",
+    "GET /api/application.one",
+    "GET /api/deployment.all",
+    "GET /api/docker.getContainersByServer",
+    "POST /api/github.createWebhook",
+    "POST /api/notification.send"
+  ]
+}
